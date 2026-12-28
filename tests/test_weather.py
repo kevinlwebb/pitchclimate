@@ -1,4 +1,4 @@
-"""Tests for pitchcontext.weather."""
+"""Tests for pitchclimate.weather."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from pitchcontext.weather import (
+from pitchclimate.weather import (
     ARCHIVE_ENDPOINT,
     FORECAST_ENDPOINT,
     OpenMeteoClient,

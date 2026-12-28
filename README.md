@@ -1,6 +1,6 @@
-# pitchcontext
+# pitchclimate
 
-**pitchcontext** is a lightweight, zero-required-dependency Python library for enriching soccer match schedules and DataFrames with stadium geospatial metadata, travel distance, timezone fatigue, fixture congestion, and kickoff weather.
+**pitchclimate** is a lightweight, zero-required-dependency Python library for enriching soccer match schedules and DataFrames with stadium geospatial metadata, travel distance, timezone fatigue, fixture congestion, and kickoff weather.
 
 Built for soccer analysts, data scientists, and MLS researchers — works out of the box with both plain Python lists of dicts and `pandas` DataFrames (including [`itscalledsoccer`](https://github.com/American-Soccer-Analysis/itscalledsoccer) game tables).
 
@@ -15,21 +15,21 @@ Built for soccer analysts, data scientists, and MLS researchers — works out of
 ## Installation
 
 ```bash
-pip install pitchcontext
+pip install pitchclimate
 ```
 
 With optional `pandas` or `requests` extras:
 
 ```bash
-pip install "pitchcontext[pandas]"
-pip install "pitchcontext[all]"
+pip install "pitchclimate[pandas]"
+pip install "pitchclimate[all]"
 ```
 
 For local development:
 
 ```bash
-git clone https://github.com/kevinwebb/pitchcontext.git
-cd pitchcontext
+git clone https://github.com/kevinwebb/pitchclimate.git
+cd pitchclimate
 pip install -e .
 ```
 
@@ -38,7 +38,7 @@ pip install -e .
 ### 1. Enriching a Match List (Zero Dependencies)
 
 ```python
-from pitchcontext import enrich_matches
+from pitchclimate import enrich_matches
 
 matches = [
     {"date": "2025-03-02T03:30:00Z", "home_team": "San Diego FC", "away_team": "St. Louis City SC"},
@@ -65,7 +65,7 @@ for m in enriched:
 enriched_with_wx = enrich_matches(
     matches,
     include_weather=True,
-    cache_dir=".pitchcontext_cache",
+    cache_dir=".pitchclimate_cache",
 )
 print(enriched_with_wx[0]["weather_temp_f"], enriched_with_wx[0]["weather_wbgt_approx_c"])
 ```
@@ -76,7 +76,7 @@ print(enriched_with_wx[0]["weather_temp_f"], enriched_with_wx[0]["weather_wbgt_a
 
 ```python
 import pandas as pd
-from pitchcontext import enrich_matches
+from pitchclimate import enrich_matches
 
 df = pd.DataFrame([
     {"date_time_utc": "2025-04-06 02:30:00 UTC", "home_team_name": "Seattle Sounders FC", "away_team_name": "San Diego FC"},
@@ -88,7 +88,7 @@ print(enriched_df[["venue_stadium", "is_turf", "away_travel_distance_miles"]])
 ### 4. Registering Custom Stadiums / Leagues
 
 ```python
-from pitchcontext import Stadium, register_stadium, lookup_stadium
+from pitchclimate import Stadium, register_stadium, lookup_stadium
 
 register_stadium(
     Stadium(

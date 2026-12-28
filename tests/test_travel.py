@@ -1,11 +1,11 @@
-"""Tests for pitchcontext.travel."""
+"""Tests for pitchclimate.travel."""
 
 from __future__ import annotations
 
 import unittest
 
-from pitchcontext.stadiums import StadiumCatalog
-from pitchcontext.travel import (
+from pitchclimate.stadiums import StadiumCatalog
+from pitchclimate.travel import (
     compute_team_travel_and_congestion,
     fixture_congestion_score,
     haversine_km,

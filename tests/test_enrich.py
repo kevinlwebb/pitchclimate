@@ -1,11 +1,11 @@
-"""Tests for pitchcontext.enrich."""
+"""Tests for pitchclimate.enrich."""
 
 from __future__ import annotations
 
 import unittest
 
-from pitchcontext.enrich import enrich_matches
-from pitchcontext.weather import OpenMeteoClient
+from pitchclimate.enrich import enrich_matches
+from pitchclimate.weather import OpenMeteoClient
 
 
 def _mock_weather_client() -> OpenMeteoClient:

@@ -98,7 +98,7 @@ class KickoffWeather:
 
 
 def _default_urllib_get(url: str, timeout: float) -> dict[str, Any]:
-    req = Request(url, headers={"User-Agent": "pitchcontext/0.1.0"})
+    req = Request(url, headers={"User-Agent": "pitchclimate/0.1.0"})
     try:
         with urlopen(req, timeout=timeout) as resp:
             payload = resp.read().decode("utf-8")
@@ -113,7 +113,7 @@ def _requests_get(url: str, timeout: float) -> dict[str, Any]:
     try:
         resp = requests.get(
             url,
-            headers={"User-Agent": "pitchcontext/0.1.0"},
+            headers={"User-Agent": "pitchclimate/0.1.0"},
             timeout=timeout,
         )
         resp.raise_for_status()

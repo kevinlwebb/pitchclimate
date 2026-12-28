@@ -1,4 +1,4 @@
-"""pitchcontext: Geospatial, travel, congestion, and weather enrichment for soccer data."""
+"""pitchclimate: Geospatial, travel, congestion, and weather enrichment for soccer data."""
 
 from .enrich import enrich_matches
 from .stadiums import (

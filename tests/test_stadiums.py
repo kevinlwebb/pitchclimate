@@ -1,11 +1,11 @@
-"""Tests for pitchcontext.stadiums."""
+"""Tests for pitchclimate.stadiums."""
 
 from __future__ import annotations
 
 import unittest
 from zoneinfo import ZoneInfo
 
-from pitchcontext.stadiums import Stadium, StadiumCatalog, get_stadium, lookup_stadium
+from pitchclimate.stadiums import Stadium, StadiumCatalog, get_stadium, lookup_stadium
 
 
 ALL_30_MLS_TEAMS = [

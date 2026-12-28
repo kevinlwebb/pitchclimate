@@ -18,7 +18,7 @@ REPO_SRC = Path(__file__).resolve().parents[1] / "src"
 if str(REPO_SRC) not in sys.path:
     sys.path.insert(0, str(REPO_SRC))
 
-from pitchcontext import enrich_matches  # noqa: E402
+from pitchclimate import enrich_matches  # noqa: E402
 
 SAMPLE_SDFC_SCHEDULE = [
     {"date": "2025-02-23T23:00:00Z", "home_team": "LA Galaxy", "away_team": "San Diego FC"},
@@ -46,7 +46,7 @@ def main() -> None:
     enriched = enrich_matches(
         SAMPLE_SDFC_SCHEDULE,
         include_weather=args.live_weather,
-        cache_dir=".pitchcontext_cache" if args.live_weather else None,
+        cache_dir=".pitchclimate_cache" if args.live_weather else None,
     )
 
     print("\n=== San Diego FC — Travel, Altitude, Turf & Congestion Report ===\n")

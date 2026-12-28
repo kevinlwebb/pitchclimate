@@ -87,7 +87,7 @@ class StadiumCatalog:
 
     def load_builtin_mls(self) -> None:
         """Load the bundled 30-club MLS stadium dataset."""
-        data_file = resources.files("pitchcontext.data").joinpath("mls_stadiums.json")
+        data_file = resources.files("pitchclimate.data").joinpath("mls_stadiums.json")
         raw_items = json.loads(data_file.read_text(encoding="utf-8"))
         self.register_many(raw_items)
 
