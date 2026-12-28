@@ -1,6 +1,14 @@
 # pitchclimate
 
+[![PyPI version](https://img.shields.io/pypi/v/pitchclimate.svg)](https://pypi.org/project/pitchclimate/)
+[![Python versions](https://img.shields.io/pypi/pyversions/pitchclimate.svg)](https://pypi.org/project/pitchclimate/)
+[![CI](https://github.com/kevinlwebb/pitchclimate/actions/workflows/ci.yml/badge.svg)](https://github.com/kevinlwebb/pitchclimate/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kevinlwebb/pitchclimate/blob/main/notebooks/quickstart.ipynb)
+
 **pitchclimate** is a lightweight, zero-required-dependency Python library for enriching soccer match schedules and DataFrames with stadium geospatial metadata, travel distance, timezone fatigue, fixture congestion, and kickoff weather.
+
+![San Diego FC 2026 Performance by Match Environment](https://raw.githubusercontent.com/kevinlwebb/pitchclimate/main/assets/sdfc_2026_travel_climate.svg)
 
 Built for soccer analysts, data scientists, and MLS researchers — works out of the box with both plain Python lists of dicts and `pandas` DataFrames (including [`itscalledsoccer`](https://github.com/American-Soccer-Analysis/itscalledsoccer) game tables).
 
@@ -28,7 +36,7 @@ pip install "pitchclimate[all]"
 For local development:
 
 ```bash
-git clone https://github.com/kevinwebb/pitchclimate.git
+git clone https://github.com/kevinlwebb/pitchclimate.git
 cd pitchclimate
 pip install -e .
 ```

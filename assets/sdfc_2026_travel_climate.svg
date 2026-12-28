@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" width="820" height="310" role="img" aria-label="San Diego FC 2026 Performance by Match Environment powered by pitchclimate">
+  <rect width="820" height="310" fill="#F8F9FA" rx="8"/>
+  <rect x="0" y="0" width="820" height="5" fill="#003A5D"/>
+  <text x="32" y="42" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="700" fill="#0B1520">San Diego FC 2026: Points Per Game by Match Environment</text>
+  <text x="32" y="64" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" fill="#5A6778">31,725 total travel miles across 17 road trips · 23 timezone hops · Computed with pitchclimate + ASA API</text>
+
+  <line x1="210" y1="88" x2="210" y2="262" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="395" y1="88" x2="395" y2="262" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="580" y1="88" x2="580" y2="262" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="765" y1="88" x2="765" y2="262" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <text x="210" y="280" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748B">0.00</text>
+  <text x="395" y="280" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748B">0.50</text>
+  <text x="580" y="280" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748B">1.00</text>
+  <text x="765" y="280" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748B">1.50 PPG</text>
+
+  <!-- Home: 1.35 -->
+  <text x="196" y="114" text-anchor="end" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0B1520">Home (Snapdragon)</text>
+  <rect x="210" y="98" width="499.5" height="22" rx="3" fill="#003A5D"/>
+  <text x="718" y="114" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#003A5D">1.35</text>
+
+  <!-- Grass: 1.19 -->
+  <text x="196" y="150" text-anchor="end" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0B1520">Natural Grass</text>
+  <rect x="210" y="134" width="440.3" height="22" rx="3" fill="#1E6091"/>
+  <text x="659" y="150" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#1E6091">1.19</text>
+
+  <!-- Away: 0.88 -->
+  <text x="196" y="186" text-anchor="end" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0B1520">Away (All Venues)</text>
+  <rect x="210" y="170" width="325.6" height="22" rx="3" fill="#64748B"/>
+  <text x="544" y="186" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#475569">0.88</text>
+
+  <!-- Artificial Turf: 0.33 -->
+  <text x="196" y="222" text-anchor="end" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0B1520">Artificial Turf (0-1-2)</text>
+  <rect x="210" y="206" width="122.1" height="22" rx="3" fill="#C26D1F"/>
+  <text x="341" y="222" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#C26D1F">0.33</text>
+
+  <!-- High Altitude: 0.00 -->
+  <text x="196" y="254" text-anchor="end" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0B1520">Altitude &gt;1,000m (0-0-2)</text>
+  <rect x="210" y="238" width="6" height="22" rx="2" fill="#B91C1C"/>
+  <text x="225" y="254" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B91C1C">0.00</text>
+</svg>
